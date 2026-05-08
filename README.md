@@ -1,4 +1,4 @@
-# dune-tmsphlex
+# dune-tms-phlex
 TMS code for DUNE's Phlex-based software stack
 
 ## Copyright and Licensing
